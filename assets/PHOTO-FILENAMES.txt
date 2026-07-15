@@ -1,0 +1,13 @@
+The background image is:
+
+birthday-hero.png
+
+Replace that file with another image using the same name to update the background.
+
+The left-side photo slider uses:
+
+IMG_20240707_071955.jpg
+IMG_20241123_065945.jpg
+IMG-20230213-WA0009.jpg
+
+Save more photos in this folder and add them to index.html if you want more slides.

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Wishes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="image-page">
+      <img
+        class="birthday-image"
+        src="assets/birthday-hero.png"
+        alt="Birthday cake with candles, flowers, gifts, and warm celebration lights"
+      />
+
+      <header class="top-brand" aria-label="Birthday header">
+        <a class="brand-logo" href="#" aria-label="Deeraj Hugar birthday home">
+          <span class="brand-mark">D</span>
+          <span class="brand-copy">
+            <strong>Deeraj Hugar</strong>
+            <small>Birthday Wishes</small>
+          </span>
+        </a>
+
+        <div class="wish-title">
+          <span>Special day</span>
+          <h1>Happy Birthday Wishes</h1>
+        </div>
+
+        <button class="song-toggle song-status" type="button" aria-live="polite" data-playing="false" aria-label="Start birthday song" title="Start birthday song">
+          <span class="song-icon" aria-hidden="true"></span>
+          <span class="song-text">Birthday Song Loading</span>
+        </button>
+      </header>
+
+      <audio
+        id="birthday-audio"
+        class="birthday-audio"
+        src="assets/harsha-birthday-song.wav"
+        autoplay
+        loop
+        preload="auto"
+        playsinline
+      ></audio>
+
+      <section class="photo-slider" aria-label="Birthday photo slider">
+        <div class="slider-card">
+          <div class="slides" id="slides">
+            <article class="slide active" data-title="Tiny Champion">
+              <img
+                src="assets/one.jpeg"
+                alt="Child sitting on a blue table"
+              />
+              <span class="memory-badge">01</span>
+            </article>
+            <article class="slide" data-title="Play Day">
+              <img
+                src="assets/two.jpeg"
+                alt="Child riding a green toy"
+              />
+              <span class="memory-badge">02</span>
+            </article>
+            <article class="slide" data-title="Cricket Smile">
+              <img
+                src="assets/three.jpeg"
+                alt="Child riding a green toy"
+              />
+              <span class="memory-badge">03</span>
+            </article>
+             <article class="slide" data-title="Cricket Smile">
+              <img
+                src="assets/five.jpeg"
+                alt="Child riding a green toy"
+              />
+              <span class="memory-badge">05</span>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="wish-marquee-wrap" aria-label="Birthday wishes">
+        <marquee class="wish-marquee" behavior="scroll" direction="left" scrollamount="7">
+          <span>Happy Birthday Deeraj Hugar</span>
+          <span>Keep smiling always</span>
+          <span>Lots of love and blessings</span>
+          <span>May your day be full of joy</span>
+          <span>Stay happy, healthy, and bright</span>
+        </marquee>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
